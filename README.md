@@ -4,7 +4,7 @@ I like learning new things, building software with AI and fixing problems that k
 
 With [Astro Automate](https://astro-automate.com), I help businesses understand what AI can do for them and put it to work. If they would rather not learn the tools, I build the software or the automation for them.
 
-Engineer, based in Perth, WA, finishing a Master of Project Management at Curtin University.
+Engineer, based in Perth, WA, studying for a Master of Project Management at Curtin University.
 
 #### What I'm building
 
